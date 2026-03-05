@@ -1,0 +1,51 @@
+body {
+    padding: 40px;
+    font-family: sans-serif;
+}
+
+.resume {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 900px;
+    margin: auto;
+}
+
+.resume .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.resume .header h1 {
+    margin: 0 0 10px 0;
+    font-size: 40px;
+}
+
+.resume .header p {
+    margin: 5px 0;
+}
+
+.resume .header img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid black;
+}
+
+.resume hr {
+    margin: 20px 0;
+    border: 1px solid black;
+}
+
+.resume .info {
+    margin-top: 20px;
+}
+
+.resume .info h3 {
+    margin-bottom: 10px;
+}
+
+.resume .info p {
+    margin: 6px 0;
+    line-height: 1.6;
+}
